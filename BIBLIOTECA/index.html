@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Virtual-Tu proximo Capitulo</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      *{margin:0; 
+        padding:0;
+        box-sizing:border-box;
+      }
+     body {
+      font-family: Arial, sans-serif;
+      background: #094472;
+      color:#170101;
+      line-height: 1.6;
+     }
+
+    .banner{
+        width: 100;
+        height: 70vh;
+        background:
+        linear-gradient(rgba(84, 111, 161, 0.6)),
+        url ("https://img.freepik.com/fotos-premium/libro-abierto-flotando-aire_956369-3352.jpg") center/cover no-repeat;
+        display: flex;
+        flex-direction: colomn;
+        justify-content: center;
+        align-items: center;
+        color: #00040bb7;
+        padding: 20px;
+    }
+    .banner h1 {
+      font-size: clamp(28px,5vw,54px);
+      margin-bottom: 16px;
+      text-shadow: 0 3px 8px rgba(14, 1, 1, 0.977);
+    }
+    .banner p {
+        font-size: clamp(20px,5vw,54px);
+        max-width: 700px;
+        margin:0 auto 28px;
+        text-shadow:0 2px 6px rgba(0,0,0,.3);
+    }
+
+      .cta-btn {
+        background: #1e0d0188;
+        color: #734d15;
+        padding: 14px 28px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 1.1rem;
+        transition: all .3s ease;
+        box-shadow:0 4px 15px rgba(0,0,0,.2);
+        display: inline-block;
+     }
+
+     .cta-btn:hover {
+        background: #e68a0082;
+        transform: scale(1.07);
+     }
+     .navbar ul {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      list-style: none;
+    }
+
+    .navbar a {
+      color: #fcfcff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .navbar a:hover {
+      color: #100d01;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    section img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+
+    .general {
+      background: #c3dbe879;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 8px;
+      max-width: 800px;
+    }
+    footer {
+      background: #6187bc9d;
+      color: #1c0202;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    footer a {
+      color: #0e0b01;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>  
+          <body>
+        <!-- banner -->
+        <section class="banner">
+          <div class="content-container">
+            <h1>"Tu Biblioteca Personal, Ahora Mas Cerca"
+             </h1>
+             <p>Explora nuestra vasta coleccion, inscribetea eventos exclusivos y forma parte de nuestra comunidad lectora !la aventura te espera!"</p>
+             <a href="#registro" class="cta-btn">Registrate gratis</a>
+             </div>
+             </section>
+
+             <header>
+              <header class="header">
+                <div class="menu container">
+                  <a href="#" class="logo">Biblioteca</a>
+                  <input type="checkbox" id="menu">
+                  <label for="menu">
+                    <img src="image/menu.png"class alt="menu">
+                  </label>
+                  <nav class="navbar">
+                    <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Categorias</a></li>
+                    <li><a href="#">Generos Literarios</a></li>
+                    <li><a href="#">Eventos</a></li>
+                    <li><a href="#">Contactanos</a></li>
+                </ul>
+                </nav>
+              </div>
+             </header>   
+
+             <div class="header-content container">
+              <h1>Bienvenido a la Biblioteca</h1>
+              <p>UN ESPACIO PARA DESCUBRIR HISTORIAS, 
+                EXPLORAR CONOCIMIENTOS Y SUMERGUIRSE EN EL MUNDO DE LA LITERATURA.
+              </p>
+              <a href="#" class="btn-1">Explora</a>
+             </div>
+             </header>
+
+             <section class="Libros">
+                <img src="Imagen de WhatsApp 2025-09-12 a las 11.05.44_1589eb2f.png" alt="">
+                <div class=" libros 1"></div>
+                <img src="A book with butterflies flying around it and a butterfly on the page _ Premium Photo_files/1652-a550633a3058d915.js.descarga" alt="">
+                <head> "NINGUNA AVENTURA DE LA IMAGUNACION TIENE MAS VALOR LITERARIO QUE EL MAS INSIGNIFICANTE EPISODIO DE LA VIDA COTIDIANA"  
+                  (Gabriel Garcia M.)</head>
+
+                <h3>
+                  
+                 <P>Hoy puedes escribir desde el amor, la gratitud, curiosidad y la alegria.
+                </P>
+                 </h3>         
+              </section>
+     </body>
+    </html>
+        
+<html lang="es">
+   <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"content="width=device-width,initial-scale=1.0">
+        <title>Biblioteca Virtual</title>
+         <style>
+            *{margin:0;padding:0;box-sizing:border-box}
+    body {
+      font-family:Arial, sans-serif;
+      background:#094472;
+      color:#00050f;
+    }
+
+    .banner {
+      width:100%;
+      height:70vh;
+      background:
+        linear-gradient(rgba(1, 6, 18, 0.922), rgba(0, 15, 10, 0.973)),
+        url("https://img.freepik.com/fotos-premium/libro-abierto-flotando-aire_956369-3352.pgn") center/cover no-repeat;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:#e5d3d3b2;
+      padding:20px;
+    }
+
+    .banner h1 {
+      font-size:clamp(28px,5vw,54px);
+      margin-bottom:16px;
+      text-shadow:0 3px 8px rgba(0,0,0,0.35);
+    }
+
+    .banner p {
+      font-size:clamp(16px,2vw,22px);
+      max-width:700px;
+      margin:0 auto 28px;
+      text-shadow:0 2px 6px rgba(0,0,0,0.3);
+    }
+
+    .cta-btn {
+      background:#db962d90; 
+      color:#100101;
+      padding:14px 30px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:700;
+      font-size:1.1rem;
+      transition:all .3s ease;
+      box-shadow:0 4px 15px rgba(0,0,0,0.25);
+    }
+
+    .cta-btn:hover {
+      background:#896a0df6; 
+      transform:scale(1.07);
+    }
+  </style>
+</head>
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca Virtual</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+
+    body {
+      font-family:Arial, sans-serif;
+      background:#f4f4f4fb;
+      color:#010116f9;
+    }
+
+    .banner {
+      width:100%;
+      height:70vh;
+      background:
+        linear-gradient(rgba(153, 57, 57, 0), rgba(221, 228, 221, 0.511)),
+        url("https://png.pngtree.com/background/20230527/original/pngtree-the-object-is-floating-in-an-open-book-picture-image_2770107.jpg") center/cover no-repeat;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:#f6f2f2de;
+      padding:20px;
+    }
+
+    .banner h1 {
+      font-size:clamp(28px,5vw,54px);
+      margin-bottom:16px;
+      text-shadow:0 3px 8px rgba(13, 10, 0, 0.92);
+    }
+
+    .banner p{
+      font-size:clamp(16px,2vw,22px);
+      max-width:700px;
+      margin:0 auto 28px;
+      text-shadow:0 2px 6px rgba(155, 172, 58, 0.822);
+    }
+
+    .cta-btn {
+      background:#bea10cce; 
+      color:#fafaf5df;
+      padding:14px 30px;
+      border-radius:6px; 
+      text-decoration:none;
+      font-weight:700;
+      font-size:1.1rem;
+      transition:all .3s ease;
+      box-shadow:0 4px 15px rgba(179, 179, 14, 0.895);
+      display:inline-block;
+    }
+
+    .cta-btn:hover{
+      background:#745b10; 
+      transform:translateY(-3px);
+    }
+     </style>
+</head>
+
+<header>
+        <div class="Menu container">
+            <label for="Menu">
+                <img src=""class="Menu-icono" alt="">
+            </label>
+            <nav clas="navbar">
+                
+            </nav>
+        </div>
+</header>
+<section>
+    <main class=" Servicios">
+        <div class="Sercvices-content container">      
+            <div class="LIBROS ?">
+                <div class="texto pendiente">
+                    <img src="boat-with-books-floating-water_524486-5354.jpg" alt="">
+                </div>
+                <p> 
+                  "Mientras el corazón late, mientras el cuerpo y alma siguen juntos, no puedo admitir que cualquier criatura dotada de voluntad tiene necesidad de perder la esperanza en la vida." 
+                  (Viaje al centro de la tierra, Julio Verne)
+                </p>
+            </div>
+        </div>
+    </main>
+</section>
+<section> 
+        <div class="general 1">
+            <h2>G.K CHESTERTON.</h2>
+            <P>"La literatura es un lujo; la ficcion es una necesidad".</P>
+            
+        </div>
+   </section>
+    <section class="general">
+        <div class="general 1- 2">
+            <h2>Miguel de Cervantes.</h2>
+            <P>"Confia en el tiempo, que suele dar dulces salidas a muchas amargas dificultades".</P>
+            
+        </div>
+        <div class="general 1-3">
+            <h2>Terry Pratchett.</h2>
+            <P>"Las historias de imaginacion tienden a molestar a aquellos que no la tienen".</P>
+        </div>
+    </section>
+
+<section class="signup" aria-labelledby="signup-title">
+  <div class="signup-box">
+    <h2 id="signup-title">Únete a Nuestra Comunidad Lectora</h2>
+    <p class="signup-text">
+      Regístrate hoy para obtener acceso completo a nuestra colección, recibir noticias sobre eventos y disfrutar de beneficios exclusivos para miembros.
+    </p>
+
+    <form class="signup-form" action="#" method="post">
+      <label for="fullname">Nombre Completo</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Tu nombre completo" required>
+
+      <label for="email">Correo Electrónico</label>
+      <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+
+      <label for="password">Contraseña</label>
+      <input type="password" id="password" name="password" placeholder="••••••••" required>
+
+      <label for="confirm">Confirmar Contraseña</label>
+      <input type="password" id="confirm" name="confirm" placeholder="Repite tu contraseña" required>
+
+      <div class="checkbox-wrap">
+        <input type="checkbox" id="newsletter" name="newsletter">
+        <label for="newsletter">Me gustaría recibir el boletín de novedades</label>
+      </div>
+
+      <button type="submit" class="btn">Registrarme</button>
+    </form>
+  </div>
+</section>
+
+<style>
+  :root {
+    --primary:#c6ad87; 
+    --secondary:#0b2b3b; 
+    --bg:#0e0ee4;
+    --text:#222;
+    --radius:12px;
+  }
+
+  .signup {
+    background: var(--bg);
+    padding: 60px 20px;
+    display:flex;
+    justify-content:center;
+  }
+
+  .signup-box {
+    background: #ded8d8;
+    border-radius: var(--radius);
+    padding: 40px 30px;
+    max-width: 480px;
+    width:100%;
+    box-shadow: 0 8px 30px rgba(19, 1, 1, 0.436);
+    text-align:center;
+  }
+
+  .signup-box h2 {
+    margin-bottom:12px;
+    font-size:1.6rem;
+    color: var(--secondary);
+  }
+
+  .signup-text {
+    font-size:1rem;
+    color:#070000;
+    margin-bottom:24px;
+    line-height:1.5;
+  }
+
+  .signup-form {
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+    text-align:left;
+  }
+
+  .signup-form label {
+    font-size:.95rem;
+    font-weight:600;
+    color: var(--secondary);
+  }
+
+  .signup-form input[type="text"],
+  .signup-form input[type="email"],
+  .signup-form input[type="password"] {
+    padding:12px 14px;
+    border:1px solid #9b4646;
+    border-radius: var(--radius);
+    font-size:1rem;
+    transition:border .2s ease;
+  }
+
+  .signup-form input:focus {
+    outline:none;
+    border-color: var(--primary);
+    box-shadow:0 0 0 3px rgba(4, 19, 59, 0.694);
+  }
+
+  .checkbox-wrap {
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:.9rem;
+    margin-top:4px;
+  }
+
+  .checkbox-wrap input {
+    width:18px; height:18px;
+  }
+
+  .btn {
+    margin-top:16px;
+    padding:14px;
+    background:var(--primary);
+    color:#160101;
+    font-weight:700;
+    border:none;
+    border-radius: var(--radius);
+    font-size:1rem;
+    cursor:pointer;
+    transition:background .2s ease, transform .15s ease;
+  }
+
+  .btn:hover {
+    background:#188688;
+    transform:translateY(-2px);
+  }
+
+  .btn:active {
+    transform:translateY(0);
+  }
+</style>
+
+    <section class="blog container">
+        <h2>Blog</h2>
+        <p>Historias por contar</p>
+        <div class="blog-content">
+            <div class="blog-1">
+                <img src="OIP.webp" alt="">
+            </div>
+        </div>       
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content container">
+            <div class="link">
+                <h3>Algunas Obras Mas Reconocidas</h3>
+                <ul>
+                    <li><a href="#">https://bibliotecadigital.ilce.edu.mx/Colecciones/ObrasClasicas/_docs/Odisea.pdf</a></li>
+                    <li><a href="#">https://drive.google.com/file/d/0B8i_fahFU7-ha3hrYmo5R1hfYU0/edit?resourcekey=0-LjVX7U1vLlmI5fndIS0y3g</a></li>
+                    <li><a href="#">https://drive.google.com/file/d/0B-q2noZlu0C3dE1zOE1lNkZQclE/view?resourcekey=0-tz_DXq1GOm-S-jrbAYv7bg</a></li> 
+                    <li><a href="#">https://books.google.com.sv/books?id=8-y-DwAAQBAJ&printsec=frontcover&hl=es#v=onepage&q&f=false</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</section>
+<footer class="site-footer" aria-labelledby="footer-title">
+  <div class="footer-inner">
+    <div class="footer-col contact">
+      <h2 id="footer-title">Contáctanos</h2>
+      <p class="address">📍 <span id="addr">[Calle 11 #4-14]</span></p>
+      <p>📞 <a href="tel:[Numero de telefono]" id="phone">[601000000]</a></p>
+      <p>✉ <a href="mailto:[CORREO@DOMINIO.COM]" id="email">[bibliotecavirtual@gmail.com]</a></p>
+      <p class="hours"><strong>Horarios:</strong><br><span id="horario">[8:00 am - 17:00 pm]</span></p>
+
+      <nav class="social" aria-label="Redes sociales">
+        <a href="[https://www.banrepcultural.org/redes]" class="social-link" title="https://www.banrepcultural.org/redesFacebook" target="_blank" rel="noopener">
+          <!-- SVG Facebook -->
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2.3v-2.9h2.3V9.2c0-2.3 1.4-3.6 3.5-3.6 1 0 2 .08 2 .08v2.2h-1.1c-1.1 0-1.5.72-1.5 1.46v1.75h2.6l-.42 2.9h-2.2v7A10 10 0 0 0 22 12z"/></svg>
+        </a>
+        <a href="[URL_TWITTER]" class="social-link" title="Twitter" target="_blank" rel="noopener">
+          <!-- SVG Twitter -->
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 5.9c-.6.3-1.2.5-1.9.6.7-.4 1.2-1 1.4-1.8-.6.4-1.3.7-2.1.9C18.6 5 17.6 4.5 16.5 4.5c-1.8 0-3.2 1.5-3.2 3.3 0 .3 0 .6.1.9-2.7-.1-5.1-1.5-6.7-3.5-.3.6-.5 1.2-.5 1.9 0 1.2.6 2.3 1.6 2.9-.5 0-1-.2-1.5-.4v.1c0 1.6 1.1 2.9 2.6 3.3-.5.2-1 .2-1.6.1.5 1.5 2 2.6 3.7 2.6-1.4 1.1-3.1 1.8-4.9 1.8-.3 0-.6 0-.9-.1C6.5 20.3 8.9 21 11.6 21c7 0 10.8-5.9 10.8-11v-.5c.8-.6 1.5-1.3 2-2.1-.7.3-1.5.5-2.2.6z"/></svg>
+        </a>
+        <a href="[URL_INSTAGRAM]" class="social-link" title="Instagram" target="_blank" rel="noopener">
+          <!-- SVG Instagram -->
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.2A4.8 4.8 0 1 0 16.8 13 4.8 4.8 0 0 0 12 8.2zm6.4-3a1.1 1.1 0 1 0 1.1 1.1 1.1 1.1 0 0 0-1.1-1.1z"/></svg>
+        </a>
+      </nav>
+
+      <div class="legal">
+        <a href="[URL_PRIVACY]">Política de Privacidad</a> 
+        <a href="[URL_TERMS]">Términos y Condiciones</a>
+      </div>
+    </div>
+
+    <div class="footer-col map" aria-hidden="false">
+            <div class="map-wrap">
+        <iframe
+          src="[https://moovitapp.com/index/es-419/transporte_p%C3%BAblico-Biblioteca_Luis_%C3%81ngel_Arango-Bogota-site_7085922-762]"
+          width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" title="Mapa de la biblioteca">
+        </iframe>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Biblioteca — Hecho con libros y amor.</p>
+  </div>
+</footer>
+
+<style>
+  :root{
+    --bg:#b1c3cd42; 
+    --accent:#b4bebefa; 
+    --muted:#010d0c;
+    --btn:#eae7e1; 
+    --text:#0d0101;
+    --radius:10px;
+  }
+
+  .site-footer{
+    background: linear-gradient(180deg, var(--bg), rgba(119, 168, 190, 0.982));
+    color:var(--text);
+    padding:40px 20px;
+    
+  }
+
+  .footer-inner{
+    max-width:1200px;
+    margin:0 auto;
+    display:flex;
+    gap:28px;
+    align-items:flex-start;
+    justify-content:space-between;
+    flex-wrap:wrap;
+  }
+
+  .footer-col{ flex:1 1 320px; min-width:260px; }
+  .footer-col.contact h2{ font-size:1.5rem; margin:0 0 12px; letter-spacing:0.3px; }
+  .footer-col.contact p{ margin:6px 0; color:var(--muted); line-height:1.35; }
+  .footer-col.contact a{ color:var(--text); text-decoration:none; font-weight:600; }
+  .footer-col.contact a:hover{ text-decoration:underline; }
+
+  .social{ display:flex; gap:10px; margin:14px 0; }
+  .social-link{
+    display:inline-grid; place-items:center;
+    width:44px; height:44px; border-radius:8px;
+    background:rgba(142, 130, 130, 0.863); text-decoration:none;
+    transition:transform .16s ease, box-shadow .16s ease;
+  }
+  .social-link svg{ width:20px;height:20px; fill:var(--btn); } /* icons in warm tone by default */
+  .social-link:hover{ transform:translateY(-4px); box-shadow:0 8px 20px rgba(2,12,20,0.5); }
+
+  .map-wrap{ border-radius:var(--radius); overflow:hidden; box-shadow:0 10px 30px rgba(2,12,20,0.6); border:1px solid rgba(255,255,255,0.04); }
+  .footer-bottom{ text-align:center; margin-top:22px; border-top:1px solid rgba(255,255,255,0.04); padding-top:18px; color:var(--muted); font-size:0.95rem; }
+
+  .legal{ margin-top:12px; color:var(--muted); font-size:.95rem; }
+  .legal a{ color:var(--muted); text-decoration:none; }
+  .legal a:hover{ color:var(--text); text-decoration:underline; }
+
+  @media (max-width: 800px){
+    .footer-inner{ gap:18px; }
+    .map-wrap iframe{ height:200px; }
+  }
+  @media (max-width:460px){
+    .social-link{ width:40px; height:40px; }
+    .footer-inner{ padding-bottom:6px; }
+  }
+</style>
+</script>
+</body>
+</html>

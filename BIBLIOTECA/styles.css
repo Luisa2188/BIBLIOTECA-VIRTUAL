@@ -1,0 +1,254 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+               'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  background-image: linear-gradient(
+    rgba(169, 228, 209, 0),
+    rgba(0,0,0,0.7)), /* corregido */
+    url(Image/bg.jpg);
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+}
+
+.menu {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: rgb(240, 242, 243);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.menu .navbar ul li {
+  position: relative;
+  float: left;
+}
+
+.menu .navbar ul li {
+  font-size: 18px;
+  padding: 20px;
+  color: rgb(14, 51, 84);
+  display: block;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#menu {
+  display: none; 
+  color: rgba(76, 122, 162, 0.8);
+}
+.menu-icono {
+  width: 35px;   /* tamaño del ícono */
+  cursor: pointer;
+}
+
+/* Ocultar el ícono en pantallas grandes */
+.menu label {
+  cursor: pointer;
+  display: none;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 991px) {
+  /* Mostrar el ícono en pantallas pequeñas */
+  .menu label {
+    display: block;
+  }
+
+  /* Ocultar el menú por defecto */
+  .menu .navbar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #323337;
+    display: none;
+    flex-direction: column;
+  }
+
+  .menu .navbar ul {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .menu .navbar ul li a {
+    padding: 15px;
+    border-bottom: 1px solid rgba(17, 1, 1, 0.95);
+  }
+
+  /* Mostrar el menú cuando el checkbox esté activo */
+  #menu:checked ~ .navbar {
+    display: flex;
+  }
+}
+
+
+
+.menu-icono {
+  width: 25px; /* corregido */
+}
+
+.menu label {
+  cursor: pointer;
+  display: none;
+}
+
+.header-content h1 {
+  font-size: 75px;
+  line-height: 80px;
+  color: #000308;
+  text-transform: uppercase;
+  margin-bottom: 35px;
+}
+
+.header-content p {
+  font-size: 16px;
+  color: rgb(7, 7, 0);
+  padding: 0 250px;
+  margin-bottom: 25px;
+}
+
+.btn-1 {
+  display: inline-block;
+  padding: 11px 35px;
+  background-color: #9e971bc9;
+  color: #030e24;
+  text-transform: uppercase;
+}  
+
+.btn-1:hover {
+  background-color: rgba(227, 227, 212, 0.089);
+}
+
+.libro {
+  padding: 100px 0;
+  background-color: #e1e2e6;
+  position: relative;
+}
+
+.libro-content { /* corregido */
+  text-align: center;
+}
+
+.libro-content h2 {
+  font-size: 55px;
+  line-height: 70px;
+  color: #323337;
+  text-transform: uppercase;
+  padding: 0 250px;
+  margin-bottom: 15px;
+}
+
+.txt-p {
+  font-size: 16px;
+  color: #414247;
+  padding: 0 250px;
+  margin-bottom: 35px;
+}
+
+.libro-group {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+ 
+.libro-1 img {
+  width: 200px;
+}
+
+.libro-img {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+@media (max-width: 991px) {
+  .menu {
+    padding: 30px;
+  }
+
+  .menu label {
+    display: initial;
+  }
+
+  .menu .navbar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #323337;
+    display: none;
+  }
+
+  .menu .navbar ul li {
+    width: 100%;
+  }
+
+  #menu:checked ~ .navbar {
+    display: block;
+  }
+  .header {
+   min-height: 0vh;
+  }
+  .header-content {
+   padding: 100px 30px;
+  }
+  .header-content {
+   padding: 0;
+  }
+
+}
+    
+    
+
+    
+     
+    
+   
+
+   
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
